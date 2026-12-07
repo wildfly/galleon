@@ -18,6 +18,10 @@
 
   <name>Galleon Testsuite</name>
   <description>Galleon Testsuite</description>
+  <properties>
+    <!-- Skip deploying tests -->
+    <central.skipPublishing>true</central.skipPublishing>
+  </properties>
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
@@ -74,22 +78,4 @@
     </dependency>
 
   </dependencies>
-  <build>
-    <plugins>
-      <plugin>
-        <groupId>org.sonatype.plugins</groupId>
-        <artifactId>nxrm3-maven-plugin</artifactId>
-        <executions>
-          <execution>
-            <id>nexus-deploy</id>
-            <phase>none</phase>
-          </execution>
-          <execution>
-            <id>nexus-staging.deploy</id>
-            <phase>none</phase>
-          </execution>
-        </executions>
-      </plugin>
-    </plugins>
-  </build>
 </project>
