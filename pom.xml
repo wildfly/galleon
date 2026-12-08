@@ -63,7 +63,7 @@
     <version.assertj>3.27.7</version.assertj>
     <version.com.io7m.xom>1.2.10</version.com.io7m.xom>
     <version.com.fasterxml.jackson.core>2.22.4</version.com.fasterxml.jackson.core>
-    <version.com.mycila.license-maven-plugin>3.0</version.com.mycila.license-maven-plugin>
+    <version.com.mycila.license-maven-plugin>5.0.0</version.com.mycila.license-maven-plugin>
     <version.junit>4.13.1</version.junit>
     <version.maven-aether-provider>3.3.9</version.maven-aether-provider>
     <version.maven-settings-builder>3.3.9</version.maven-settings-builder>
@@ -105,7 +105,7 @@
     <releaseProfiles>central-release</releaseProfiles>
     <signTag>true</signTag>
     <tagNameFormat>@{project.version}</tagNameFormat>
-    <arguments>-DskipTests -Dcentral.autoPublish=${central.autoPublish} -Dcentral.waitUntil=${central.waitUntil}</arguments>
+    <arguments>-DskipTests -Dcentral.autoPublish=${central.autoPublish} -Dcentral.waitUntil=${central.waitUntil} -Drelease</arguments>
     <!-- Do not push changes by default when using the maven-release-plugin:prepare -->
     <pushChanges>false</pushChanges>
     <!-- Use the local directory when using perform -->
